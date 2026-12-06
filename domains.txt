@@ -1,0 +1,15 @@
+# Simple list of domains to block
+# 
+
+# apple private relay
+mask.icloud.com
+mask-h2.icloud.com
+mask.apple-dns.net
+mask-api.fe.apple-dns.net
+mask-t.apple-dns.net
+
+# misc 
+doh.dns.apple.com
+dns.google
+chromium.dns.nextdns.io
+doh.cleanbrowsing.org
