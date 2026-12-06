@@ -1,15 +1,15 @@
 # Simple list of domains to block
-# 
+# https://raw.githubusercontent.com/gsimpson105/Blocklist/refs/heads/main/domains.txt
 
 # apple private relay
-mask.icloud.com
-mask-h2.icloud.com
-mask.apple-dns.net
-mask-api.fe.apple-dns.net
-mask-t.apple-dns.net
+0.0.0.0 mask.icloud.com
+0.0.0.0 mask-h2.icloud.com
+0.0.0.0 mask.apple-dns.net
+0.0.0.0 mask-api.fe.apple-dns.net
+0.0.0.0 mask-t.apple-dns.net
 
 # misc 
-doh.dns.apple.com
-dns.google
-chromium.dns.nextdns.io
-doh.cleanbrowsing.org
+0.0.0.0 doh.dns.apple.com
+0.0.0.0 dns.google
+0.0.0.0 chromium.dns.nextdns.io
+0.0.0.0 doh.cleanbrowsing.org
