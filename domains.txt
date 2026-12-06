@@ -9,7 +9,4 @@
 0.0.0.0 mask-t.apple-dns.net
 
 # misc 
-0.0.0.0 doh.dns.apple.com
-0.0.0.0 dns.google
-0.0.0.0 chromium.dns.nextdns.io
-0.0.0.0 doh.cleanbrowsing.org
+#0.0.0.0 aoflix.com
